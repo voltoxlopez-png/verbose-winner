@@ -1,0 +1,7 @@
+<resources>
+    <!-- La UI se dibuja con Jetpack Compose; este tema base solo define
+         el fondo y la ausencia de ActionBar nativa para la Activity. -->
+    <style name="Theme.ControlGastos" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo_claro</item>
+    </style>
+</resources>
